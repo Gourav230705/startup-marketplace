@@ -6,6 +6,7 @@ const app = express();
 
 const authRoutes = require("./routes/auth.routes");
 const startupRoutes = require("./routes/startup.routes");
+const adminRoutes = require("./routes/admin.routes");
 
 // Middlewares
 app.use(cors());
@@ -18,6 +19,8 @@ app.get("/", (req, res) => {
 
 app.use("/api/auth", authRoutes);
 app.use("/api/startups", startupRoutes);
+app.use("/api/admin", adminRoutes);
+
 
 
 
